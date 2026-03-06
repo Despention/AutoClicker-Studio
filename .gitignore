@@ -1,0 +1,51 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+*.so
+
+# === Virtual Environments ===
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# === PyInstaller ===
+*.manifest
+*.spec.bak
+
+# === App data ===
+# Пользовательские данные хранятся в ~/.autoclick_studio/
+# Не трогаем их здесь, но на всякий случай:
+*.db
+anchors/
+
+# === IDE / Editors ===
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# === Logs ===
+*.log
